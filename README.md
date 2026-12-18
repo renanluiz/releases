@@ -9,6 +9,7 @@ Cada aplicativo tem suas versões publicadas na aba [Releases](../../releases), 
 | Aplicativo | Descrição | Pacote |
 | --- | --- | --- |
 | Connect TV | Player de IPTV para Android TV: TV ao vivo, guia de programação (EPG), filmes e séries, perfis e favoritos. | `app.iptv.player` |
+| Free My TV | Launcher para Android TV com prateleira de apps, timers da Alexa, Liquid Glass e screensaver com Google Fotos. | `io.freemytv` |
 
 ## Como instalar
 
